@@ -37,26 +37,47 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ## 🏗️ Architecture
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│              VMware Workstation 26H1 (32 GB RAM)            │
-│                                                             │
-│  ┌──────────────┐    ┌─────────────────────────────────┐   │
-│  │   pfSense    │    │          LAN 192.168.100.0/24   │   │
-│  │  (Firewall)  │────│                                 │   │
-│  │  WAN: NAT    │    │  ┌─────────────┐ ┌──────────┐  │   │
-│  └──────────────┘    │  │Windows Srv  │ │  Ubuntu  │  │   │
-│                       │  │   2025      │ │  Server  │  │   │
-│                       │  │ AD/DNS/DHCP │ │GLPI/OCS  │  │   │
-│                       │  └─────────────┘ └──────────┘  │   │
-│                       │                                 │   │
-│                       │  ┌─────────────┐ ┌──────────┐  │   │
-│                       │  │   Ubuntu    │ │ Windows  │  │   │
-│                       │  │   Server    │ │  11 Pro  │  │   │
-│                       │  │Netbox/Zabbix│ │  Client  │  │   │
-│                       │  └─────────────┘ └──────────┘  │   │
-│                       └─────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
+## 🏗️ Network Architecture
+
+```mermaid
+graph TD
+    Internet((🌐 Internet)) -->|WAN / NAT| PF
+
+    PF["🔒 pfSense — Firewall / Router
+    Gateway: 192.168.100.1"]
+
+    PF --> SW
+
+    SW["⇄ Virtual LAN Switch — 192.168.100.0/24"]
+
+    SW --> DC["🖥️ Windows Server 2025
+    dc01 — 192.168.100.10
+    Active Directory · DNS · DHCP · GPO"]
+
+    SW --> GLPI["🐧 Ubuntu Server — GLPI
+    srv-glpi — 192.168.100.20
+    GLPI · OCS Inventory · MariaDB · Docker"]
+
+    SW --> MON["🐧 Ubuntu Server — Monitor
+    srv-monitor — 192.168.100.30
+    Netbox · Zabbix · Ansible · PostgreSQL"]
+
+    SW --> WC["💻 Windows 11 Pro
+    pc-win — 192.168.100.100
+    Domain member · OCS Agent"]
+
+    SW --> LC["🐧 Ubuntu Desktop
+    pc-linux — 192.168.100.101
+    Linux workstation · OCS Agent"]
+
+    style PF fill:#7f1d1d,stroke:#ef4444,color:#fff
+    style SW fill:#1e3a5f,stroke:#3b82f6,color:#bfdbfe
+    style DC fill:#0c1a3a,stroke:#0078d4,color:#93c5fd
+    style GLPI fill:#0a2a1a,stroke:#16a34a,color:#86efac
+    style MON fill:#1a0a2a,stroke:#9333ea,color:#d8b4fe
+    style WC fill:#0c1a3a,stroke:#38bdf8,color:#bae6fd
+    style LC fill:#0a1a0a,stroke:#f59e0b,color:#fde68a
+    style Internet fill:#1e293b,stroke:#64748b,color:#f1f5f9
 ```
 
 ---
