@@ -134,7 +134,7 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ---
 
-## 🌐 Network Design
+##  Network Design
 
 ### IP Addressing Plan
 
