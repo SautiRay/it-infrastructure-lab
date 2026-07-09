@@ -11,7 +11,7 @@
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Architecture](#architecture)
@@ -25,7 +25,7 @@
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 This project simulates a **complete enterprise IT infrastructure** deployed on a single workstation using VMware virtualization. It covers the full spectrum of IT operations: system administration, network management, monitoring, automation, and development.
 
@@ -35,13 +35,13 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 <img width="2728" height="3608" alt="it_infrastructure_network_diagram_v3" src="https://github.com/user-attachments/assets/30dbc665-bece-42da-91d1-a582155ea1b6" />
 
 ---
 
-## 🛠️ Technologies
+##  Technologies
 
 ### Virtualization
 | Tool | Version | Role |
@@ -80,9 +80,9 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ---
 
-## 🚀 Project Phases
+##  Project Phases
 
-### ✅ Phase 1 — Core Infrastructure
+###  Phase 1 — Core Infrastructure
 > **Status:** 🔄 In Progress
 
 **Goal:** Deploy the foundational infrastructure components
@@ -101,7 +101,7 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ---
 
-### 🔜 Phase 2 — Monitoring & Automation
+###  Phase 2 — Monitoring & Automation
 > **Status:** 📅 Planned
 
 **Goal:** Add monitoring, network documentation, and automation
@@ -118,7 +118,7 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ---
 
-### 🔜 Phase 3 — Development & API Integration
+###  Phase 3 — Development & API Integration
 > **Status:** 📅 Planned
 
 **Goal:** Develop Python applications integrating GLPI and Netbox APIs
@@ -157,7 +157,7 @@ The project is structured in **3 progressive phases**, each adding a new layer o
 
 ---
 
-## 🚦 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -183,7 +183,7 @@ cat README.md
 
 ---
 
-## 📚 Documentation
+## 📁 Documentation
 
 Each phase contains detailed documentation:
 
@@ -217,7 +217,7 @@ it-infrastructure-lab/
 
 ---
 
-## 💡 Skills Demonstrated
+##  Skills Demonstrated
 
 | Category | Skills |
 |----------|--------|
@@ -244,10 +244,10 @@ it-infrastructure-lab/
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
-> 💡 **Note:** This is a personal homelab project built for learning and portfolio purposes. All configurations follow real-world enterprise best practices.
+>  **Note:** This is a personal homelab project built for learning and portfolio purposes. All configurations follow real-world enterprise best practices.
